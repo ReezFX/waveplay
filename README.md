@@ -9,11 +9,9 @@
 Waveplay is a free music player for Windows and Linux. It plays your own files without an account and without an internet connection, connects to Spotify if you want it to, and turns every track into a live picture that listens to the music.
 
 <p align="center">
-  <a href="https://github.com/ReezFX/waveplay/releases"><img src="assets/laden-windows.webp" width="31%" alt="Download for Windows"></a>
-  &nbsp;
-  <a href="https://github.com/ReezFX/waveplay/releases"><img src="assets/laden-debian.webp" width="31%" alt="Download for Debian and Ubuntu"></a>
-  &nbsp;
-  <a href="https://github.com/ReezFX/waveplay/releases"><img src="assets/laden-arch.webp" width="31%" alt="Download for Arch Linux"></a>
+  <a href="https://github.com/ReezFX/waveplay/releases"><img src="assets/laden-windows.webp" width="262" alt="Download for Windows"></a>
+  <a href="https://github.com/ReezFX/waveplay/releases"><img src="assets/laden-debian.webp" width="262" alt="Download for Debian and Ubuntu"></a>
+  <a href="https://github.com/ReezFX/waveplay/releases"><img src="assets/laden-arch.webp" width="262" alt="Download for Arch Linux"></a>
 </p>
 
 > [!IMPORTANT]
@@ -95,11 +93,9 @@ A Mac version is planned. There is no date yet.
 
 ## Requirements
 
-| | |
-| --- | --- |
-| **Graphics** | A graphics card with a current driver. Development and measurements were done on a GeForce RTX 5070. Ray tracing is optional. |
-| **Linux** | X11 or Wayland, PipeWire or PulseAudio. |
-| **DLSS** | Experimental, Windows and RTX cards only. The NVIDIA files are not included. |
+- **Graphics:** A graphics card with a current driver. Development and measurements were done on a GeForce RTX 5070. Ray tracing is optional.
+- **Linux:** X11 or Wayland, PipeWire or PulseAudio.
+- **DLSS:** Experimental, Windows and RTX cards only. The NVIDIA files are not included.
 
 ## Spotify
 
